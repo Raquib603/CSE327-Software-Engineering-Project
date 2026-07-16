@@ -1,2 +1,3 @@
-# CSE327-Software-Engineering-Project
-Entity relationship diagram (ER), Use-case diagram, Class and sequence diagram considering your system architecture.
+#06 Financial Market Portfolio Simulator
+--Md Raquib Hassan
+--ID 2022483642
